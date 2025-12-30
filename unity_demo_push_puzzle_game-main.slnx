@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Ultraleap.TouchFree.Tooling.csproj" />
+  <Project Path="Ultraleap.PhysicalHandsExamples.Editor.csproj" />
+  <Project Path="Ultraleap.Tracking.PhysicalHandsExamples.csproj" />
+</Solution>
